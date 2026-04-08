@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RepVault Coming Soon</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(135deg,#000 0%,#120d00 22%,#2a1f00 50%,#120d00 78%,#000 100%);color:#d4af37;min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:linear-gradient(120deg,transparent,rgba(212,175,55,.08),transparent);animation:shineMove 9s linear infinite;pointer-events:none}
+body::after{content:"";position:fixed;inset:0;background-image:radial-gradient(rgba(212,175,55,.08) 1px, transparent 1px);background-size:36px 36px;opacity:.35;pointer-events:none}
+@keyframes shineMove{0%{transform:translateX(-65%)}100%{transform:translateX(65%)}}
+.wrapper{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px}
+.shell{width:min(1120px,100%);display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.panel,.form-panel{background:rgba(13,13,13,.94);border:1px solid rgba(212,175,55,.7);border-radius:28px;box-shadow:0 22px 60px rgba(0,0,0,.42)}
+.panel{padding:44px 40px;position:relative;overflow:hidden}
+.panel::before{content:"";position:absolute;top:-80px;right:-80px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle, rgba(212,175,55,.18), transparent 70%)}
+.form-panel{padding:34px 28px;align-self:center}
+.logo{font-family:'Brush Script MT',cursive;font-size:4.1rem;line-height:1;background:linear-gradient(90deg,#d4af37,#f8ecb8,#d4af37);-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 18px rgba(212,175,55,.28);margin-bottom:16px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:9px 16px;border:1px solid #d4af37;border-radius:999px;background:rgba(212,175,55,.08);color:#f3d97a;font-size:.92rem;margin-bottom:18px}
+h1{margin:0 0 14px;font-size:3rem;line-height:1.03;color:#f7e7ab;max-width:640px}
+.sub{font-size:1.05rem;color:#f3d97a;max-width:620px;line-height:1.6;margin-bottom:28px}
+.hero-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.mini{background:rgba(255,255,255,.02);border:1px solid rgba(212,175,55,.5);border-radius:18px;padding:18px 16px;backdrop-filter:blur(2px)}
+.mini .icon{font-size:1.45rem;margin-bottom:10px}.mini strong{display:block;color:#f7e7ab;margin-bottom:8px;font-size:1rem}.mini span{display:block;color:#f3d97a;font-size:.94rem;line-height:1.45}
+.callout{margin-top:22px;padding:16px 18px;border:1px solid rgba(212,175,55,.5);border-radius:18px;background:rgba(212,175,55,.06);color:#f7e7ab}
+.callout strong{display:block;margin-bottom:6px}
+.form-title{font-size:1.55rem;color:#f7e7ab;margin:0 0 10px}.form-copy{color:#f3d97a;font-size:.96rem;line-height:1.55;margin:0 0 20px}
+form{display:grid;gap:14px}.field{display:grid;gap:8px;text-align:left}.field label{font-size:.9rem;color:#f3d97a;font-weight:600}input{width:100%;background:#0d0d0d;color:#d4af37;border:1px solid rgba(212,175,55,.7);border-radius:14px;padding:15px 16px;font-size:1rem;outline:none;transition:border-color .2s ease, box-shadow .2s ease}input:focus{border-color:#f3d97a;box-shadow:0 0 0 4px rgba(212,175,55,.08)}button{background:linear-gradient(90deg,#d4af37,#f0dc90);color:#000;border:none;border-radius:14px;padding:15px 18px;font-weight:800;font-size:1rem;cursor:pointer;transition:transform .15s ease, filter .2s ease}button:hover{filter:brightness(1.05);transform:translateY(-1px)}.legal{margin-top:14px;color:#f3d97a;font-size:.86rem;line-height:1.45}.success{display:none;margin-top:16px;padding:14px 16px;border-radius:16px;border:1px solid #d4af37;background:rgba(212,175,55,.08);color:#f7e7ab}.footer-note{margin-top:24px;padding-top:18px;border-top:1px solid rgba(212,175,55,.2);color:#cdb465;font-size:.9rem}
+@media (max-width:920px){.shell{grid-template-columns:1fr}.panel,.form-panel{padding:28px 22px}.logo{font-size:3.2rem}h1{font-size:2.3rem}.hero-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="shell">
+    <section class="panel">
+      <div class="logo">RepVault</div>
+      <div class="badge">✦ Website coming soon</div>
+      <h1>The official RepVault website is almost here.</h1>
+      <p class="sub">Sign up now to get the official launch link the moment it drops. You’ll also be first in line for new arrivals, restocks, and major updates.</p>
+
+      <div class="hero-grid">
+        <div class="mini">
+          <div class="icon">🔗</div>
+          <strong>Direct Launch Link</strong>
+          <span>Be sent the official site link as soon as RepVault goes live.</span>
+        </div>
+        <div class="mini">
+          <div class="icon">📦</div>
+          <strong>New Drop Alerts</strong>
+          <span>Get updates on launches, restocks, and availability before everyone else.</span>
+        </div>
+        <div class="mini">
+          <div class="icon">⚡</div>
+          <strong>Priority Access</strong>
+          <span>Stay ahead with fast notifications sent right to your inbox or phone.</span>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Why sign up now?</strong>
+        RepVault is launching with the same premium black-and-gold style as the main brand, and this page is your early access pass.
+      </div>
+
+      <div class="footer-note">Premium look. Simple signup. Instant contact-ready launch alert.</div>
+    </section>
+
+    <aside class="form-panel">
+      <h2 class="form-title">Join the launch list</h2>
+      <p class="form-copy">Enter your info below and your device will open a ready-to-send email so you can be added to the RepVault launch list.</p>
+
+      <form id="signupForm">
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" type="text" placeholder="Enter your name" required>
+        </div>
+
+        <div class="field">
+          <label for="contactInfo">Email or phone number</label>
+          <input id="contactInfo" type="text" placeholder="Enter your email or phone" required>
+        </div>
+
+        <button type="submit">Notify Me When It Launches</button>
+      </form>
+
+      <div id="successMessage" class="success">
+        Your message is ready. Send it to join the RepVault launch list.
+      </div>
+
+      <div class="legal">By signing up, you’re asking to receive the official launch link and future site updates from RepVault.</div>
+    </aside>
+  </div>
+</div>
+
+<script>
+const form = document.getElementById('signupForm');
+const successMessage = document.getElementById('successMessage');
+
+form.addEventListener('submit', function(event){
+  event.preventDefault();
+
+  const fullName = document.getElementById('fullName').value.trim();
+  const contactInfo = document.getElementById('contactInfo').value.trim();
+
+  if(!fullName || !contactInfo){
+    return;
+  }
+
+  const message = `RepVault Launch Signup | Name: ${fullName} | Contact: ${contactInfo}`;
+
+  window.location.href = `mailto:Desouzavictor45@gmail.com?subject=${encodeURIComponent('RepVault Launch Signup')}&body=${encodeURIComponent(message)}`;
+
+  successMessage.style.display = 'block';
+  form.reset();
+});
+</script>
+</body>
+</html>
